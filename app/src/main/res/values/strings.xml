@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Electricity Bill Estimator</string>
+    <string name="monthly_electricity_bill_calculator">Monthly Electricity Bill Calculator</string>
+    <string name="select_month">Select Month</string>
+    <string name="electricity_unit_used_kwh">Electricity Unit Used (kWh)</string>
+    <string name="enter_unit_1_1000">Enter unit (1 - 1000)</string>
+    <string name="rebate_percentage">Rebate Percentage (%)</string>
+    <string name="result_will_be_shown_here">Result will be shown here</string>
+    <string name="calculate">Calculate</string>
+    <string name="_0">0 %</string>
+</resources>
